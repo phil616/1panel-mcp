@@ -1,0 +1,45 @@
+# Build outputs
+/bin/
+/dist/
+/build/
+*.exe
+*.test
+*.out
+*.prof
+
+# Go workspace and tooling caches
+/vendor/
+/coverage/
+coverage.*
+
+# Local runtime configuration and secrets
+.env
+.env.*
+!.env.example
+test_instance_data
+*.local
+*.secret
+*.secrets
+
+# TLS certificates and private keys
+*.key
+*.pem
+*.p12
+*.pfx
+*.crt
+*.csr
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+tmp/
+temp/
+
+# Editor and OS files
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
